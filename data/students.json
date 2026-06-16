@@ -1,0 +1,32 @@
+{
+  "9922151069": {
+    "name": "nantha",
+    "department": "CSE",
+    "reg_no": "9922151069",
+    "registered_at": "2026-03-14T07:04:06.678914"
+  },
+  "9922151070": {
+    "name": "KISHORE",
+    "department": "ECE",
+    "reg_no": "9922151070",
+    "registered_at": "2026-03-14T18:40:08.648804"
+  },
+  "9922151071": {
+    "name": "SAKTHI",
+    "department": "CSE",
+    "reg_no": "9922151071",
+    "registered_at": "2026-03-14T18:44:00.488801"
+  },
+  "CS001": {
+    "name": "NANTHA",
+    "department": "CSE",
+    "reg_no": "CS001",
+    "registered_at": "2026-04-11T22:35:22.327078"
+  },
+  "9922151068": {
+    "name": "ARUN",
+    "department": "CSE",
+    "reg_no": "9922151068",
+    "registered_at": "2026-04-11T22:39:25.145693"
+  }
+}

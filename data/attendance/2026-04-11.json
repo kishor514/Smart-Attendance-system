@@ -1,0 +1,47 @@
+{
+  "CS001": {
+    "reg_no": "CS001",
+    "name": "NANTHA",
+    "department": "CSE",
+    "date": "2026-04-11",
+    "time": "22:35:52",
+    "status": "Present",
+    "confidence": 61.93
+  },
+  "9922151069": {
+    "reg_no": "9922151069",
+    "name": "nantha",
+    "department": "CSE",
+    "date": "2026-04-11",
+    "time": "--:--:--",
+    "status": "Absent",
+    "confidence": null
+  },
+  "9922151070": {
+    "reg_no": "9922151070",
+    "name": "KISHORE",
+    "department": "ECE",
+    "date": "2026-04-11",
+    "time": "--:--:--",
+    "status": "Absent",
+    "confidence": null
+  },
+  "9922151071": {
+    "reg_no": "9922151071",
+    "name": "SAKTHI",
+    "department": "CSE",
+    "date": "2026-04-11",
+    "time": "--:--:--",
+    "status": "Absent",
+    "confidence": null
+  },
+  "9922151068": {
+    "reg_no": "9922151068",
+    "name": "VINOTH",
+    "department": "CSE",
+    "date": "2026-04-11",
+    "time": "22:38:21",
+    "status": "Present",
+    "confidence": 77.67
+  }
+}

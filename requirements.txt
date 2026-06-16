@@ -1,0 +1,8 @@
+flask
+flask-cors
+opencv-python
+numpy
+Pillow
+pandas
+schedule
+requests

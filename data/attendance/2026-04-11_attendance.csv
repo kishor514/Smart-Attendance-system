@@ -1,0 +1,6 @@
+reg_no,name,department,date,time,status,confidence
+CS001,NANTHA,CSE,2026-04-11,22:35:52,Present,61.93
+9922151069,nantha,CSE,2026-04-11,--:--:--,Absent,
+9922151070,KISHORE,ECE,2026-04-11,--:--:--,Absent,
+9922151071,SAKTHI,CSE,2026-04-11,--:--:--,Absent,
+9922151068,VINOTH,CSE,2026-04-11,22:38:21,Present,77.67

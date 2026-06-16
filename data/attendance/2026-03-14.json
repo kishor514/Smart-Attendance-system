@@ -1,0 +1,20 @@
+{
+  "9922151069": {
+    "reg_no": "9922151069",
+    "name": "nantha",
+    "department": "CSE",
+    "date": "2026-03-14",
+    "time": "07:05:56",
+    "status": "Present",
+    "confidence": 76.17
+  },
+  "9922151070": {
+    "reg_no": "9922151070",
+    "name": "KISHORE",
+    "department": "ECE",
+    "date": "2026-03-14",
+    "time": "18:41:31",
+    "status": "Present",
+    "confidence": 74.12
+  }
+}
