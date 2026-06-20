@@ -1,8 +1,9 @@
 flask
 flask-cors
-opencv-python
+opencv-contrib-python
 numpy
 Pillow
 pandas
 schedule
 requests
+gunicorn
